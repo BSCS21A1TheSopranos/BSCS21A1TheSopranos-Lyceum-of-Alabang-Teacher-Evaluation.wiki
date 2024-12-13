@@ -9,6 +9,7 @@
 4.   Backing Service: The app will rely on external services, including a database for data storage. These backing services will be referenced by configurable connections strings, ensuring flexibility in development and production comments.
 
 5.   Build, Release, and Run: 
+
 •   Build – The application will be built using Visual Studio, with automated builds through testing and deployment.
 
 •   Release – Releases will be tagged and deployed in stages., first to testing environments, then to production after verification.
