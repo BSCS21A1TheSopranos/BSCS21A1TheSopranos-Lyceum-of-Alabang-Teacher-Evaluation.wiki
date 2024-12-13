@@ -1,0 +1,1 @@
+Currently, evaluations of teachers may lack structure and accessibility, limiting opportunities for fair feedback and improvement. Without a centralized system, evaluations may be inconsistent, and teachers might not receive clear, actionable feedback.
