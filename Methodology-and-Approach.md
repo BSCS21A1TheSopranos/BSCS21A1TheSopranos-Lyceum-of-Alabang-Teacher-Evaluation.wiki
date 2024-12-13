@@ -1,4 +1,4 @@
-###The development of the Lyceum of Alabang Teacher Evaluation System adheres to the principles of 12-Factor Apps to ensure the efficiency, maintainability, and balance of deployment across development and production environments.
+### The development of the Lyceum of Alabang Teacher Evaluation System adheres to the principles of 12-Factor Apps to ensure the efficiency, maintainability, and balance of deployment across development and production environments.
 
 1.   Codebase: The project will use a single code repository managed through github. The repository will be organized into folders such as source code, config for configurable files, and lib for any third-party libraries.
 
@@ -10,7 +10,9 @@
 
 5.   Build, Release, and Run: 
 •   Build – The application will be built using Visual Studio, with automated builds through testing and deployment.
+
 •   Release – Releases will be tagged and deployed in stages., first to testing environments, then to production after verification.
+
 •   Run – The application will run as a self-contained executable on Windows machines, ensuring consistent runtime behavior.  
 
 6.   Processes: The app will consist of UI processes and background services. These tasks will be stateless, allowing them to be run in parallel if necessary for better performance.
